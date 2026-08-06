@@ -1,0 +1,56 @@
+{
+  "name": "segunbadmus-platform-io",
+  "version": "3.11.0",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "biome check . --write --error-on-warnings",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "type-check": "next typegen && tsc --noEmit -p tsconfig.typecheck.json"
+  },
+  "dependencies": {
+    "@base-ui/react": "1.6.0",
+    "@hookform/resolvers": "^5.4.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "1.23.0",
+    "next": "16.2.10",
+    "nuqs": "^2.9.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-hook-form": "^7.81.0",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.2",
+    "@tailwindcss/postcss": "4.3.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "postcss": "^8.5.16",
+    "tailwindcss": "4.3.2",
+    "typescript": "~6.0.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "brace-expansion": "5.0.6",
+      "jsdom>undici": "7.28.0",
+      "next>postcss": "8.5.16",
+      "picomatch": "4.0.4",
+      "smol-toml": "1.6.1"
+    },
+    "onlyBuiltDependencies": ["esbuild"]
+  },
+  "browserslist": [
+    "defaults and fully supports es6-module",
+    "not dead"
+  ]
+}
