@@ -31,12 +31,13 @@ const navItems = [
     description: "Bio and expertise",
     icon: "user" as MobileNavIcon,
   },
+  /**
   {
     href: "/projects",
     label: "Projects",
     description: "GitHub repos, open-source, and experiments",
     icon: "briefcase" as MobileNavIcon,
-  },
+  },*/
   {
     href: "/publication",
     label: "Publication",
