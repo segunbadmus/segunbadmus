@@ -82,15 +82,7 @@ export function Footer() {
               >
                 <GitHubMark className="h-5 w-5" aria-hidden="true" />
               </a>
-              <a
-                href={PROFILE.socialUrls.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-xs text-foreground/60 hover:text-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                aria-label="LinkedIn"
-              >
-                <LinkedInMark className="h-5 w-5" aria-hidden="true" />
-              </a>
+              
               <a
                 href={PROFILE.socialUrls.medium}
                 target="_blank"
