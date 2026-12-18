@@ -38,7 +38,6 @@ export default function Home() {
     <div className="flex min-h-screen flex-col">
       <Hero />
       <About />
-      /** <FeaturedProjects /> */
     </div>
   );
 }
